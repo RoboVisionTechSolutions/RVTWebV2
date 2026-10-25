@@ -3420,6 +3420,37 @@ h3 {
   }
 }
 
+#courses.section {
+  padding-top: 40px;
+  padding-bottom: 40px;
+}
+
+#courses .section-title h2 {
+  font-size: clamp(1.8rem, 3vw, 2.25rem) !important;
+}
+
+#courses article img {
+  aspect-ratio: 16 / 8.5 !important;
+}
+
+#courses .course-card-enhanced {
+  padding: clamp(22px, 2vw, 30px) clamp(20px, 2.4vw, 30px) !important;
+}
+
+#courses .course-card-enhanced .icon-circle {
+  width: 64px !important;
+  height: 64px !important;
+  border-radius: 16px !important;
+}
+
+#courses .course-card-enhanced .icon-circle i {
+  font-size: 2rem !important;
+}
+
+#courses .course-card-enhanced .title {
+  font-size: 1.35rem !important;
+}
+
 @media (max-width: 768px) {
   .container {
     --bs-gutter-x: 1rem;
